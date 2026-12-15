@@ -1,6 +1,4 @@
-from pathlib import Path
-
-content = r'''"""
+"""
 Scratch project comment helpers for Mistium's Pyodide Python extension.
 
 Project: https://scratch.mit.edu/projects/1451522913/
@@ -127,7 +125,3 @@ async def refresh_and_get_latest():
 def comments_as_json():
     """Return the current cached comments as JSON text."""
     return json.dumps(_comments_cache, ensure_ascii=False)
-'''
-path = Path("/mnt/data/scratch_project_comments.py")
-path.write_text(content, encoding="utf-8")
-print(f"Created {path} ({path.stat().st_size} bytes)")
